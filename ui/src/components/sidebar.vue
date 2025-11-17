@@ -140,7 +140,8 @@ import {
   mdiTune,
   mdiViewDashboard,
 } from '@mdi/js';
-import { version } from '../../../package.json';
+import pkg from '../../package.json'
+const version = pkg.version
 
 import { bus } from '@/main';
 import { routes } from '@/router';

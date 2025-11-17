@@ -28,7 +28,8 @@
 </template>
 
 <script>
-import { version } from '../../../../package.json';
+import pkg from '../../../package.json'
+const version = pkg.version
 import { mdiEye, mdiEyeOff } from '@mdi/js';
 
 import { getConfig } from '@/api/config.api';

@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  cameraui:
+    build: .
+    container_name: cameraui
+    ports:
+      - "8081:8081"
+    volumes:
+      - ~/.camera.ui:/root/.camera.ui      # <-- mount config
+      - /etc/localtime:/etc/localtime:ro   # (optional timezone fix)
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
